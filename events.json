@@ -1,24 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T10:11:01.792Z",
+  "lastUpdated": "2026-12-02T10:11:06.641Z",
   "events": [
-    {
-      "title": "Finals Wellness Massages",
-      "description": "",
-      "location": "RL Student Union",
-      "start": "2026-12-01T15:00:00.000Z",
-      "displayDate": "Tue, Dec 1",
-      "displayTime": "9:00 AM",
-      "calendar": "Events Calendar"
-    },
-    {
-      "title": "Archives/Library Event",
-      "description": "Lunch Noon-1pm (Student Union)\nCharles Brill Photo Exhibit (RLNC Library\nPhoto identification (Student Union)\nFamily Portraits (Check in lobby)",
-      "location": "TBD",
-      "start": "2026-12-01T18:00:00.000Z",
-      "displayDate": "Tue, Dec 1",
-      "displayTime": "12:00 PM",
-      "calendar": "Events Calendar"
-    },
     {
       "title": "Finals Wellness Massages",
       "description": "",
@@ -124,6 +106,15 @@
       "location": "Campus",
       "start": "2026-12-23T06:00:00.000Z",
       "displayDate": "Wed, Dec 23",
+      "displayTime": "12:00 AM",
+      "calendar": "Academic Calendar"
+    },
+    {
+      "title": "New Years Day (Closed)",
+      "description": "",
+      "location": "Campus",
+      "start": "2027-01-01T06:00:00.000Z",
+      "displayDate": "Fri, Jan 1",
       "displayTime": "12:00 AM",
       "calendar": "Academic Calendar"
     }
