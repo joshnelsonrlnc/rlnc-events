@@ -1,44 +1,17 @@
 {
-  "lastUpdated": "2026-12-03T10:11:00.821Z",
+  "lastUpdated": "2026-12-04T10:11:00.765Z",
   "events": [
     {
-      "title": "Finals Wellness Massages",
+      "title": "ePortfolio Presentations, Room 5",
       "description": "",
-      "location": "RL Student Union",
-      "start": "2026-12-03T15:00:00.000Z",
-      "displayDate": "Thu, Dec 3",
-      "displayTime": "9:00 AM",
-      "calendar": "Events Calendar"
-    },
-    {
-      "title": "ePortfolio Presentations, Room Two",
-      "description": "",
-      "location": "Red Lake: Classrom 207, MPLS: Miriam's office, Red Lake Nation College-2-East-Classroom 207 (8)",
+      "location": "Red Lake: Classroom 211, MPLS: Chief's Room, Minneapolis Site-F2-MPLS Chief's Room (25), Red Lake Nation College-2-East-Classroom 211 (8)",
       "start": "2026-12-04T18:00:00.000Z",
       "displayDate": "Fri, Dec 4",
       "displayTime": "12:00 PM",
       "calendar": "Academic Calendar"
     },
     {
-      "title": "ePortfolio Presentations, Room One",
-      "description": "",
-      "location": "Red Lake: Classroom 112, MPLS: Boardroom, Red Lake Nation College-1-East-Classroom 112 (8)",
-      "start": "2026-12-04T18:00:00.000Z",
-      "displayDate": "Fri, Dec 4",
-      "displayTime": "12:00 PM",
-      "calendar": "Academic Calendar"
-    },
-    {
-      "title": "ePortfolio Presentations, Room Three",
-      "description": "",
-      "location": "Red Lake: Classroom 209, MPLS: Classroom 220, Minneapolis Site-F2-MPLS Classroom 220 (12), Red Lake Nation College-2-East-Classroom 209 (8)",
-      "start": "2026-12-04T18:00:00.000Z",
-      "displayDate": "Fri, Dec 4",
-      "displayTime": "12:00 PM",
-      "calendar": "Academic Calendar"
-    },
-    {
-      "title": "ePortfolio Presentations, Room Four",
+      "title": "ePortfolio Presentations, Room 4",
       "description": "",
       "location": "Red Lake: Classroom 210, MPLS: Classroom 214, Red Lake Nation College-2-East-Classroom 210 (9), Minneapolis Site-F2-MPLS Classroom 214 (10)",
       "start": "2026-12-04T18:00:00.000Z",
@@ -47,9 +20,27 @@
       "calendar": "Academic Calendar"
     },
     {
-      "title": "ePortfolio Presentations, Room Five",
+      "title": "ePortfolio Presentations, Room 3",
       "description": "",
-      "location": "Red Lake: Classroom 211, MPLS: Chief's Room, Minneapolis Site-F2-MPLS Chief's Room (25), Red Lake Nation College-2-East-Classroom 211 (8)",
+      "location": "Red Lake: Classroom 209, MPLS: Classroom 220, Minneapolis Site-F2-MPLS Classroom 220 (12), Red Lake Nation College-2-East-Classroom 209 (8)",
+      "start": "2026-12-04T18:00:00.000Z",
+      "displayDate": "Fri, Dec 4",
+      "displayTime": "12:00 PM",
+      "calendar": "Academic Calendar"
+    },
+    {
+      "title": "ePortfolio Presentations, Room 1",
+      "description": "",
+      "location": "Red Lake: Classroom 112, MPLS: Boardroom, Red Lake Nation College-1-East-Classroom 112 (8)",
+      "start": "2026-12-04T18:00:00.000Z",
+      "displayDate": "Fri, Dec 4",
+      "displayTime": "12:00 PM",
+      "calendar": "Academic Calendar"
+    },
+    {
+      "title": "ePortfolio Presentations, Room 2",
+      "description": "",
+      "location": "Red Lake: Classrom 207, MPLS: Miriam's office, Red Lake Nation College-2-East-Classroom 207 (8)",
       "start": "2026-12-04T18:00:00.000Z",
       "displayDate": "Fri, Dec 4",
       "displayTime": "12:00 PM",
