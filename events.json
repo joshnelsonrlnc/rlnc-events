@@ -1,51 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T10:11:00.765Z",
+  "lastUpdated": "2026-12-05T10:11:00.503Z",
   "events": [
-    {
-      "title": "ePortfolio Presentations, Room 5",
-      "description": "",
-      "location": "Red Lake: Classroom 211, MPLS: Chief's Room, Minneapolis Site-F2-MPLS Chief's Room (25), Red Lake Nation College-2-East-Classroom 211 (8)",
-      "start": "2026-12-04T18:00:00.000Z",
-      "displayDate": "Fri, Dec 4",
-      "displayTime": "12:00 PM",
-      "calendar": "Academic Calendar"
-    },
-    {
-      "title": "ePortfolio Presentations, Room 4",
-      "description": "",
-      "location": "Red Lake: Classroom 210, MPLS: Classroom 214, Red Lake Nation College-2-East-Classroom 210 (9), Minneapolis Site-F2-MPLS Classroom 214 (10)",
-      "start": "2026-12-04T18:00:00.000Z",
-      "displayDate": "Fri, Dec 4",
-      "displayTime": "12:00 PM",
-      "calendar": "Academic Calendar"
-    },
-    {
-      "title": "ePortfolio Presentations, Room 3",
-      "description": "",
-      "location": "Red Lake: Classroom 209, MPLS: Classroom 220, Minneapolis Site-F2-MPLS Classroom 220 (12), Red Lake Nation College-2-East-Classroom 209 (8)",
-      "start": "2026-12-04T18:00:00.000Z",
-      "displayDate": "Fri, Dec 4",
-      "displayTime": "12:00 PM",
-      "calendar": "Academic Calendar"
-    },
-    {
-      "title": "ePortfolio Presentations, Room 1",
-      "description": "",
-      "location": "Red Lake: Classroom 112, MPLS: Boardroom, Red Lake Nation College-1-East-Classroom 112 (8)",
-      "start": "2026-12-04T18:00:00.000Z",
-      "displayDate": "Fri, Dec 4",
-      "displayTime": "12:00 PM",
-      "calendar": "Academic Calendar"
-    },
-    {
-      "title": "ePortfolio Presentations, Room 2",
-      "description": "",
-      "location": "Red Lake: Classrom 207, MPLS: Miriam's office, Red Lake Nation College-2-East-Classroom 207 (8)",
-      "start": "2026-12-04T18:00:00.000Z",
-      "displayDate": "Fri, Dec 4",
-      "displayTime": "12:00 PM",
-      "calendar": "Academic Calendar"
-    },
     {
       "title": "Final Exams",
       "description": "",
@@ -61,6 +16,15 @@
       "location": "RL Student Union",
       "start": "2026-12-09T18:00:00.000Z",
       "displayDate": "Wed, Dec 9",
+      "displayTime": "12:00 PM",
+      "calendar": "Events Calendar"
+    },
+    {
+      "title": "Christmas Party",
+      "description": "Student and Staff Christmas party",
+      "location": "RL Student Union",
+      "start": "2026-12-11T18:00:00.000Z",
+      "displayDate": "Fri, Dec 11",
       "displayTime": "12:00 PM",
       "calendar": "Events Calendar"
     },
