@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T10:11:00.213Z",
+  "lastUpdated": "2026-12-13T10:11:01.441Z",
   "events": [
     {
       "title": "Final Exams",
@@ -43,6 +43,15 @@
       "location": "Campus",
       "start": "2027-01-01T06:00:00.000Z",
       "displayDate": "Fri, Jan 1",
+      "displayTime": "12:00 AM",
+      "calendar": "Academic Calendar"
+    },
+    {
+      "title": "Faculty/Staff In-service",
+      "description": "",
+      "location": "Campus",
+      "start": "2027-01-12T06:00:00.000Z",
+      "displayDate": "Tue, Jan 12",
       "displayTime": "12:00 AM",
       "calendar": "Academic Calendar"
     }
