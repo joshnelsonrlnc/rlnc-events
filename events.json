@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-14T10:11:00.464Z",
+  "lastUpdated": "2026-12-15T10:11:01.362Z",
   "events": [
-    {
-      "title": "Final Exams",
-      "description": "",
-      "location": "Campus",
-      "start": "2026-12-08T06:00:00.000Z",
-      "displayDate": "Tue, Dec 8",
-      "displayTime": "12:00 AM",
-      "calendar": "Academic Calendar"
-    },
     {
       "title": "Final Grades Due",
       "description": "",
@@ -52,6 +43,15 @@
       "location": "Campus",
       "start": "2027-01-12T06:00:00.000Z",
       "displayDate": "Tue, Jan 12",
+      "displayTime": "12:00 AM",
+      "calendar": "Academic Calendar"
+    },
+    {
+      "title": "SP27 Student Orientation",
+      "description": "",
+      "location": "Campus",
+      "start": "2027-01-14T06:00:00.000Z",
+      "displayDate": "Thu, Jan 14",
       "displayTime": "12:00 AM",
       "calendar": "Academic Calendar"
     }
