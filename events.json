@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T10:11:00.743Z",
+  "lastUpdated": "2026-12-20T10:11:00.179Z",
   "events": [
     {
       "title": "Holiday Break (Closed)",
@@ -52,6 +52,15 @@
       "location": "Campus",
       "start": "2027-01-18T06:00:00.000Z",
       "displayDate": "Mon, Jan 18",
+      "displayTime": "12:00 AM",
+      "calendar": "Academic Calendar"
+    },
+    {
+      "title": "First Day of Classes",
+      "description": "",
+      "location": "Campus",
+      "start": "2027-01-19T06:00:00.000Z",
+      "displayDate": "Tue, Jan 19",
       "displayTime": "12:00 AM",
       "calendar": "Academic Calendar"
     }
