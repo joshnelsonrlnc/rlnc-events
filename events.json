@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T10:11:00.328Z",
+  "lastUpdated": "2026-12-26T10:11:01.359Z",
   "events": [
     {
       "title": "Holiday Break (Closed)",
@@ -9,15 +9,6 @@
       "displayDate": "Mon, Dec 21",
       "displayTime": "12:00 AM",
       "calendar": "Events Calendar"
-    },
-    {
-      "title": "Holiday Break (Closed)",
-      "description": "",
-      "location": "Campus",
-      "start": "2026-12-23T06:00:00.000Z",
-      "displayDate": "Wed, Dec 23",
-      "displayTime": "12:00 AM",
-      "calendar": "Academic Calendar"
     },
     {
       "title": "New Years Day (Closed)",
