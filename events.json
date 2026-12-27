@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T10:11:01.359Z",
+  "lastUpdated": "2026-12-27T10:11:00.073Z",
   "events": [
     {
       "title": "Holiday Break (Closed)",
@@ -52,6 +52,15 @@
       "location": "Campus",
       "start": "2027-01-19T06:00:00.000Z",
       "displayDate": "Tue, Jan 19",
+      "displayTime": "12:00 AM",
+      "calendar": "Academic Calendar"
+    },
+    {
+      "title": "Last Day to Add/Drop",
+      "description": "",
+      "location": "Campus",
+      "start": "2027-01-26T06:00:00.000Z",
+      "displayDate": "Tue, Jan 26",
       "displayTime": "12:00 AM",
       "calendar": "Academic Calendar"
     }
