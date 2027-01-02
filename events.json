@@ -1,24 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T10:10:59.958Z",
+  "lastUpdated": "2027-01-02T10:11:00.160Z",
   "events": [
-    {
-      "title": "Holiday Break (Closed)",
-      "description": "",
-      "location": "Campus",
-      "start": "2026-12-21T06:00:00.000Z",
-      "displayDate": "Mon, Dec 21",
-      "displayTime": "12:00 AM",
-      "calendar": "Events Calendar"
-    },
-    {
-      "title": "New Years Day (Closed)",
-      "description": "",
-      "location": "Campus",
-      "start": "2027-01-01T06:00:00.000Z",
-      "displayDate": "Fri, Jan 1",
-      "displayTime": "12:00 AM",
-      "calendar": "Academic Calendar"
-    },
     {
       "title": "Faculty/Staff In-service",
       "description": "",
